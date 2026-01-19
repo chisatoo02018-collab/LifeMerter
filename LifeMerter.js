@@ -83,7 +83,6 @@ mainStack.addSpacer();
 for (let i = 0; i < dataItems.length; i++) {
 const item = dataItems[i];
 
-```
 // 縦スタック
 const vStack = mainStack.addStack();
 vStack.layoutVertically();
@@ -171,8 +170,6 @@ textStack.addSpacer();
 if (i < dataItems.length - 1) {
   mainStack.addSpacer(CFG.itemSpacing);
 }
-
-```
 
 }
 
@@ -277,7 +274,6 @@ else pathFg.addLine(new Point(x, y));
 ctx.addPath(pathFg);
 ctx.strokePath();
 
-```
 ctx.setFillColor(activeColor);
 const startX = center.x + radius * Math.cos(startAngle);
 const startY = center.y + radius * Math.sin(startAngle);
@@ -285,8 +281,6 @@ ctx.fillEllipse(new Rect(startX - strokeW/2, startY - strokeW/2, strokeW, stroke
 const endX = center.x + radius * Math.cos(endAngle);
 const endY = center.y + radius * Math.sin(endAngle);
 ctx.fillEllipse(new Rect(endX - strokeW/2, endY - strokeW/2, strokeW, strokeW));
-
-```
 
 }
 
